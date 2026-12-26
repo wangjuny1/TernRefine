@@ -1,16 +1,21 @@
 <div align="center">
 
-# TernRefine
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/wordmark-dark.svg">
+    <img src="docs/assets/wordmark.svg" alt="TernRefine" width="320">
+  </picture>
+</h1>
 
 **Gradient-Guided Fixed-Capacity Refinement of Ternary LLMs**
 
-Junyi Wang · University of Electronic Science and Technology of China
+**Junyi Wang** · University of Electronic Science and Technology of China
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-306998)](pyproject.toml)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.5.1%2B-EE4C2C)](requirements.txt)
-[![License](https://img.shields.io/badge/License-MIT-168477)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-234F89?style=flat-square&labelColor=283D55)](pyproject.toml)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.5.1%2B-116B83?style=flat-square&labelColor=283D55)](requirements.txt)
+[![License](https://img.shields.io/badge/License-MIT-08766D?style=flat-square&labelColor=283D55)](LICENSE)
 
-[Quick start](#quick-start) · [Paper results](#paper-results) · [Reproduction](#reproduction) · [Implementation](#implementation) · [Citation](#citation)
+**[Quick start](#quick-start) · [Paper results](#paper-results) · [Reproduction](#reproduction) · [Implementation](#implementation) · [Citation](#citation)**
 
 </div>
 

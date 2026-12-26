@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="72" viewBox="0 0 352 72" role="img" aria-labelledby="name">
+  <title id="name">TernRefine</title>
+  <g fill="#AFD5FF">
+    <rect x="6" y="11" width="14" height="14" rx="3"/>
+    <rect x="24" y="11" width="14" height="14" rx="3"/>
+    <rect x="42" y="11" width="14" height="14" rx="3"/>
+  </g>
+  <g fill="#455F78">
+    <rect x="6" y="29" width="14" height="14" rx="3"/>
+    <rect x="42" y="29" width="14" height="14" rx="3"/>
+    <rect x="6" y="47" width="14" height="14" rx="3"/>
+    <rect x="42" y="47" width="14" height="14" rx="3"/>
+  </g>
+  <g fill="#69DBCA">
+    <rect x="24" y="29" width="14" height="14" rx="3"/>
+    <rect x="24" y="47" width="14" height="14" rx="3"/>
+  </g>
+  <text x="72" y="55" textLength="270" lengthAdjust="spacingAndGlyphs" font-family="Helvetica, Arial, Liberation Sans, sans-serif" font-weight="700" font-size="56" letter-spacing="-2" fill="#AFD5FF">Tern<tspan fill="#69DBCA">Refine</tspan></text>
+</svg>
